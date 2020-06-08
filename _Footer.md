@@ -1,1 +1,1 @@
-footer
+如果需要读取相关的接口信息，请直接查看bilihp-api-document
