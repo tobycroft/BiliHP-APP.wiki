@@ -27,3 +27,31 @@
 大家再部署好服务器后，再启动的时候会显示密码，你可以通过APP绑定这个密码，即可绑定你的服务器！
 
 接下来的操作均可通过APP或者PC面板远程操作
+
+
+
+### 路由器版本：
+
+    opkg update
+    opkg install curl ca-bundle wget screen -y
+    curl -O http://pandorabox.tuuz.cc:8000/app/c2c_router_linux
+    chmod 777 c2c_router_linux
+    ./c2c_router_linux
+
+
+
+### Linux服务器版本(已经装过wget可以跳过)：
+
+    yum install wget screen curl -y
+    apt install wget screen curl -y
+    curl -O http://pandorabox.tuuz.cc:8000/app/c2c_linux
+    chmod 777 c2c_linux
+    ./c2c_linux
+
+
+
+### Windows服务器版本：
+
+    64位：http://pandorabox.tuuz.cc:8000/app/c2c_win64.exe
+    
+    32位：http://pandorabox.tuuz.cc:8000/app/c2c_win32.exe
